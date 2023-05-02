@@ -1,0 +1,3 @@
+The collectioncard.js file, which can be found in the components folder, is a React component structured as a [MUI Card](https://mui.com/material-ui/react-card/).
+
+The CardMedia is the image of the collection as pulled from Drupal. CardContent is the collection's title and body text. CardAction is a link to the alias of the collection, which will open the collection page as generated in the [Collection.js](https://github.com/EmpathyBytes/empathy-bytes-2023/wiki/Collection.js) template.
