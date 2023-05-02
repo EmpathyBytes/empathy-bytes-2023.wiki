@@ -1,0 +1,3 @@
+The interviewcard.js component is a React component created with the [MUI Card](https://mui.com/material-ui/react-card/) object.
+
+The CardMedia is the image of the interview as pulled from Drupal. CardContent is the interview's title, body text, author, and other relevant information as pulled in the GraphQL query. CardAction is a link to the alias of the interview, which will open the interview page as generated in the [Interview.js](https://github.com/EmpathyBytes/empathy-bytes-2023/wiki/Interview.js) template.
